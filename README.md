@@ -1,4 +1,4 @@
-# usemektup-com
+# Mektup
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usemektup-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usemektup.com/
+Mektup provides programmable email infrastructure for people, AI agents, and SaaS applications. It offers a REST API and MCP server to send and receive real email on custom domains, supporting features like shared inboxes, form-to-email, and AI agent mailboxes. Pricing starts at $20 per month for 25 domains and unlimited mailboxes, with additional enterprise options.
+
+**Areas:** Email · API · AI agents · SaaS · Programmable
+
+## Mektup on APIs.io
+
+Everything profiled for Mektup is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usemektup-com/](https://apis.io/providers/usemektup-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [Mektup Account API](https://apis.io/apis/usemektup-com/usemektup-com-account-api/) — The Account API from Mektup, for account.
+- [Mektup Billing API](https://apis.io/apis/usemektup-com/usemektup-com-billing-api/) — The Billing API from Mektup, for billing.
+- [Mektup Contacts API](https://apis.io/apis/usemektup-com/usemektup-com-contacts-api/) — The Contacts API from Mektup, for contacts.
+- [Mektup Domains API](https://apis.io/apis/usemektup-com/usemektup-com-domains-api/) — The Domains API from Mektup, for domains.
+- [Mektup Drafts API](https://apis.io/apis/usemektup-com/usemektup-com-drafts-api/) — The Drafts API from Mektup, for drafts.
+- [Mektup Folders API](https://apis.io/apis/usemektup-com/usemektup-com-folders-api/) — The Folders API from Mektup, for folders.
+- [Mektup Forwarding API](https://apis.io/apis/usemektup-com/usemektup-com-forwarding-api/) — The Forwarding API from Mektup, for forwarding.
+- [Mektup Identity API](https://apis.io/apis/usemektup-com/usemektup-com-identity-api/) — The Identity API from Mektup, for identity.
+- [Mektup Mailboxes API](https://apis.io/apis/usemektup-com/usemektup-com-mailboxes-api/) — The Mailboxes API from Mektup, for mailboxes.
+- [Mektup Messages API](https://apis.io/apis/usemektup-com/usemektup-com-messages-api/) — The Messages API from Mektup, for messages.
+- [Mektup Sending API](https://apis.io/apis/usemektup-com/usemektup-com-sending-api/) — The Sending API from Mektup, for sending.
+- [Mektup Vacation API](https://apis.io/apis/usemektup-com/usemektup-com-vacation-api/) — The Vacation API from Mektup, for vacation.
+- [Mektup Webhooks API](https://apis.io/apis/usemektup-com/usemektup-com-webhooks-api/) — The Webhooks API from Mektup, for webhooks.
+- [Mektup API Keys API](https://apis.io/apis/usemektup-com/usemektup-com-api-keys-api/) — The API Keys API from Mektup, for api keys.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Mektup Agentic Access](https://apis.io/agentic-access/usemektup-com/usemektup-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateDomainResult](https://apis.io/schemas/usemektup-com/usemektup-com-create-domain-result/)
+- [CreateMailboxResult](https://apis.io/schemas/usemektup-com/usemektup-com-create-mailbox-result/)
+- [MessageBase](https://apis.io/schemas/usemektup-com/usemektup-com-message-base/)
+- [MessageDetail](https://apis.io/schemas/usemektup-com/usemektup-com-message-detail/)
+- [Recommendation](https://apis.io/schemas/usemektup-com/usemektup-com-recommendation/)
+- [Usage](https://apis.io/schemas/usemektup-com/usemektup-com-usage/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usemektup Com Context](https://apis.io/jsonld/usemektup-com/usemektup-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Mektup API Rules](https://apis.io/rules/usemektup-com/usemektup-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mektup Authentication](https://apis.io/security/usemektup-com/usemektup-com-authentication/)
+- [Mektup Domain Security](https://apis.io/security/usemektup-com/usemektup-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Mektup Plans Pricing](https://apis.io/plans/usemektup-com/usemektup-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usemektup.com/)
+- [Documentation](https://usemektup.com/docs/)
+- [API reference](https://usemektup.com/docs/api.md)
+- [Pricing](https://usemektup.com/pricing/)
+
+## API Evangelist rating
+
+**Kin Score 46.8** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 67.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 31.5 |
+
+**Agent readiness 47.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usemektup-com/](https://apis.io/providers/usemektup-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Mektup: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usemektup-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
